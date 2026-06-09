@@ -1,0 +1,5 @@
+Software Engineer: Python, Data Structures, APIs, SQL
+Data Analyst: Python, SQL, Excel, Power BI
+Machine Learning Engineer: Python, ML, Deep Learning, NLP
+Backend Developer: Node.js, APIs, Databases
+AI Engineer: Python, LLM, RAG, NLP, FastAPI
